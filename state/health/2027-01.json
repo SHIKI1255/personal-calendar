@@ -1,0 +1,13 @@
+{
+  "year": 2027,
+  "month": "2027-01",
+  "week": "2026-W53",
+  "last_checked": "2027-01-01T02:43:39.115594+00:00",
+  "release": "028746d3282242b83cfbc429a26ec83965fb84cf37632e8ba385acff8583a351",
+  "years": [
+    2024,
+    2030
+  ],
+  "run_url": "https://github.com/SHIKI1255/personal-calendar/actions/runs/53077476903",
+  "rollback": false
+}
